@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse Fitness — Train Hard. Live Strong. Become Unstoppable.</title>
+<meta name="description" content="Pulse Fitness is a premium strength and performance club built for transformation, community and results.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Custom cursor glow (decorative) -->
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">PULSE<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#programs" class="nav-link" data-section="programs">Programs</a>
+      <a href="#trainers" class="nav-link" data-section="trainers">Trainers</a>
+      <a href="#membership" class="nav-link" data-section="membership">Membership</a>
+      <a href="#testimonials" class="nav-link" data-section="testimonials">Testimonials</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <a href="#membership" class="btn btn-accent nav-cta">Join Today</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#programs" class="mobile-link">Programs</a>
+    <a href="#trainers" class="mobile-link">Trainers</a>
+    <a href="#membership" class="mobile-link">Membership</a>
+    <a href="#testimonials" class="mobile-link">Testimonials</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#membership" class="btn btn-accent mobile-cta">Join Today</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow">Lagos&nbsp;·&nbsp;Est. 2013</p>
+        <h1 class="hero-title">
+          Train Hard.<br>
+          Live Strong.<br>
+          <span class="text-accent">Become Unstoppable.</span>
+        </h1>
+        <p class="hero-sub">
+          Pulse Fitness is a members-only strength club built for people who refuse
+          to settle. Elite coaching, a driven community and a program engineered
+          around one outcome — real, lasting transformation.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#membership" class="btn btn-accent btn-lg ripple">Join Today</a>
+          <a href="#programs" class="btn btn-outline btn-lg ripple">View Programs</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-count="2500" data-suffix="+">0</span>
+            <span class="stat-label">Members</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="40">0</span>
+            <span class="stat-label">Coaches</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="12">0</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="96" data-suffix="%">0</span>
+            <span class="stat-label">Member Retention</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80"
+               alt="Pulse Fitness athlete mid-lift under studio lighting"
+               class="hero-image" loading="eager">
+        </div>
+        <div class="hero-float-card hero-float-card-1">
+          <span class="dot"></span> Live class in progress
+        </div>
+        <div class="hero-float-card hero-float-card-2">
+          <strong>+18kg</strong>
+          <span>avg. strength gain / 90 days</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ================= TRUSTED BY ================= -->
+  <section class="trusted" aria-label="Trusted by">
+    <p class="trusted-label">Trusted by athletes from</p>
+    <div class="trusted-track">
+      <span class="trusted-logo">NIMBUS</span>
+      <span class="trusted-logo">FORGE&nbsp;CO</span>
+      <span class="trusted-logo">ATLAS</span>
+      <span class="trusted-logo">VERTEX</span>
+      <span class="trusted-logo">KINETIC</span>
+      <span class="trusted-logo">STRIDE</span>
+    </div>
+  </section>
+
+  <!-- ================= WHY PULSE ================= -->
+  <section class="why" id="why">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Why Pulse</p>
+      <h2 class="section-title">Built different, on purpose.</h2>
+      <p class="section-sub">Every detail of Pulse is engineered around one goal — helping you become the strongest version of yourself.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16M4 12a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2M4 12a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2M20 12a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2M20 12a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2M7 7v10M17 7v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Elite Coaches</h3>
+        <p>Certified performance coaches who build programs around your body, your goals and your limits — not a template.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.6"/></svg>
+        </div>
+        <h3>Modern Equipment</h3>
+        <p>A fully equipped strength and conditioning floor, refreshed yearly, with zero wait for the machines that matter.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-3.5 3-5.5 6.5-5.5 10a5.5 5.5 0 0 0 11 0c0-1.4-.5-2.6-1.2-3.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 21v-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Nutrition Support</h3>
+        <p>In-house nutrition coaching that turns your training into results — practical plans built around your real life.</p>
+      </div>
+
+      <div class="feature-card" data-reveal>
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21c0-3.9 3.6-7 8-7s8 3.1 8 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Personalized Programs</h3>
+        <p>No two members train the same. Your program adapts every four weeks based on real progress data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROGRAMS ================= -->
+  <section class="programs" id="programs">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Featured Programs</p>
+      <h2 class="section-title">Pick your discipline.</h2>
+      <p class="section-sub">Three proven training paths, coached daily, scaled to every level.</p>
+    </div>
+
+    <div class="program-grid">
+      <article class="program-card" data-reveal>
+        <div class="program-image">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="Strength training rack loaded with plates" loading="lazy">
+        </div>
+        <div class="program-body">
+          <span class="program-tag">01</span>
+          <h3>Strength Training</h3>
+          <p>Progressive barbell programming built on the big lifts — squat, press, pull. Get measurably stronger, every cycle.</p>
+          <a href="#membership" class="program-link">Explore program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+
+      <article class="program-card" data-reveal>
+        <div class="program-image">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="High intensity interval training session" loading="lazy">
+        </div>
+        <div class="program-body">
+          <span class="program-tag">02</span>
+          <h3>HIIT</h3>
+          <p>High-output interval circuits designed to torch fat, build conditioning and sharpen mental toughness fast.</p>
+          <a href="#membership" class="program-link">Explore program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+
+      <article class="program-card" data-reveal>
+        <div class="program-image">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=900&q=80" alt="Functional fitness athlete mid movement" loading="lazy">
+        </div>
+        <div class="program-body">
+          <span class="program-tag">03</span>
+          <h3>Functional Fitness</h3>
+          <p>Movement-based training that builds real-world strength, mobility and balance for everyday performance.</p>
+          <a href="#membership" class="program-link">Explore program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="about-image" data-reveal>
+      <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=1000&q=80" alt="Members training together at Pulse Fitness">
+    </div>
+
+    <div class="about-copy" data-reveal>
+      <p class="eyebrow">About Pulse</p>
+      <h2 class="section-title">A club built by lifters, for lifters.</h2>
+      <p class="about-text">
+        Pulse Fitness opened in 2013 with one barbell rack and a simple belief:
+        strength changes everything. Twelve years later, we're one of Lagos'
+        most trusted performance clubs — home to a community that trains with
+        purpose, coaches who care about your progress, and a facility built to
+        match your ambition.
+      </p>
+      <p class="about-text">
+        We're not interested in crowded floors or generic programming. We're
+        interested in your next personal best.
+      </p>
+
+      <div class="achievement-grid">
+        <div class="achievement-card">
+          <span class="achievement-icon">★</span>
+          <span>Award Winning Coaches</span>
+        </div>
+        <div class="achievement-card">
+          <span class="achievement-icon">24</span>
+          <span>24/7 Access</span>
+        </div>
+        <div class="achievement-card">
+          <span class="achievement-icon">＋</span>
+          <span>Premium Equipment</span>
+        </div>
+        <div class="achievement-card">
+          <span class="achievement-icon">◎</span>
+          <span>Community Driven</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BMI CALCULATOR ================= -->
+  <section class="bmi" id="bmi-calculator">
+    <div class="bmi-card" data-reveal>
+      <div class="bmi-copy">
+        <p class="eyebrow">Know Your Numbers</p>
+        <h2 class="section-title">Check your BMI.</h2>
+        <p class="section-sub">A simple starting point — not the whole picture. Your coach will build your real plan around far more than this.</p>
+
+        <form class="bmi-form" id="bmiForm">
+          <div class="bmi-field">
+            <label for="bmiHeight">Height (cm)</label>
+            <input type="number" id="bmiHeight" name="height" placeholder="175" min="100" max="250" required>
+          </div>
+          <div class="bmi-field">
+            <label for="bmiWeight">Weight (kg)</label>
+            <input type="number" id="bmiWeight" name="weight" placeholder="72" min="30" max="300" required>
+          </div>
+          <button type="submit" class="btn btn-accent ripple bmi-submit">Calculate BMI</button>
+        </form>
+      </div>
+
+      <div class="bmi-result" id="bmiResult" aria-live="polite">
+        <div class="bmi-result-ring">
+          <svg viewBox="0 0 120 120" class="bmi-ring-svg">
+            <circle cx="60" cy="60" r="52" class="bmi-ring-track"></circle>
+            <circle cx="60" cy="60" r="52" class="bmi-ring-fill" id="bmiRingFill"></circle>
+          </svg>
+          <div class="bmi-ring-value">
+            <span id="bmiValue">—</span>
+            <small>BMI</small>
+          </div>
+        </div>
+        <p class="bmi-category" id="bmiCategory">Enter your details to calculate</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRAINERS ================= -->
+  <section class="trainers" id="trainers">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Meet the Trainers</p>
+      <h2 class="section-title">Coached by the best.</h2>
+      <p class="section-sub">Certified, competitive and genuinely invested in your progress.</p>
+    </div>
+
+    <div class="trainer-grid">
+      <article class="trainer-card" data-reveal>
+        <div class="trainer-image">
+          <img src="https://images.unsplash.com/photo-1607962837359-5e7e89f86776?auto=format&fit=crop&w=700&q=80" alt="Portrait of trainer James Carter">
+          <div class="trainer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+            <a href="#" aria-label="X">X</a>
+          </div>
+        </div>
+        <h3>James Carter</h3>
+        <p class="trainer-spec">Strength &amp; Powerlifting · 9 yrs</p>
+      </article>
+
+      <article class="trainer-card" data-reveal>
+        <div class="trainer-image">
+          <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=80" alt="Portrait of trainer John Bennett">
+          <div class="trainer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+            <a href="#" aria-label="X">X</a>
+          </div>
+        </div>
+        <h3>John Bennett</h3>
+        <p class="trainer-spec">HIIT &amp; Conditioning · 7 yrs</p>
+      </article>
+
+      <article class="trainer-card" data-reveal>
+        <div class="trainer-image">
+          <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?auto=format&fit=crop&w=700&q=80" alt="Portrait of trainer Daniel Foster">
+          <div class="trainer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+            <a href="#" aria-label="X">X</a>
+          </div>
+        </div>
+        <h3>Daniel Foster</h3>
+        <p class="trainer-spec">Functional Movement · 11 yrs</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= MEMBERSHIP ================= -->
+  <section class="membership" id="membership">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Membership</p>
+      <h2 class="section-title">Simple pricing. Serious results.</h2>
+
+      <div class="pricing-toggle" role="group" aria-label="Billing period">
+        <span class="toggle-label" data-active="true">Monthly</span>
+        <button class="toggle-switch" id="pricingToggle" role="switch" aria-checked="false" aria-label="Toggle yearly pricing">
+          <span class="toggle-knob"></span>
+        </button>
+        <span class="toggle-label">Yearly <span class="toggle-save">Save 20%</span></span>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <article class="price-card" data-reveal>
+        <h3>Starter</h3>
+        <p class="price-desc">For those just beginning the journey.</p>
+        <div class="price-amount">
+          <span class="currency">₦</span><span class="price-value" data-monthly="25,000" data-yearly="20,000">25,000</span><span class="price-period">/mo</span>
+        </div>
+        <ul class="price-features">
+          <li>Full gym floor access</li>
+          <li>2 group classes / week</li>
+          <li>App-based progress tracking</li>
+          <li>Locker access</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline ripple price-cta">Get Started</a>
+      </article>
+
+      <article class="price-card price-card-featured" data-reveal>
+        <span class="price-badge">Most Popular</span>
+        <h3>Performance</h3>
+        <p class="price-desc">Our most complete training experience.</p>
+        <div class="price-amount">
+          <span class="currency">₦</span><span class="price-value" data-monthly="55,000" data-yearly="44,000">55,000</span><span class="price-period">/mo</span>
+        </div>
+        <ul class="price-features">
+          <li>Unlimited gym floor access</li>
+          <li>Unlimited group classes</li>
+          <li>Monthly coach check-in</li>
+          <li>Nutrition guidance</li>
+          <li>24/7 facility access</li>
+        </ul>
+        <a href="#contact" class="btn btn-accent ripple price-cta">Get Started</a>
+      </article>
+
+      <article class="price-card" data-reveal>
+        <h3>Elite</h3>
+        <p class="price-desc">For those who want it all, always.</p>
+        <div class="price-amount">
+          <span class="currency">₦</span><span class="price-value" data-monthly="95,000" data-yearly="76,000">95,000</span><span class="price-period">/mo</span>
+        </div>
+        <ul class="price-features">
+          <li>Everything in Performance</li>
+          <li>Weekly 1:1 coaching</li>
+          <li>Personalized nutrition plan</li>
+          <li>Priority booking</li>
+          <li>Recovery suite access</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline ripple price-cta">Get Started</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= SUCCESS STORIES ================= -->
+  <section class="stories">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Success Stories</p>
+      <h2 class="section-title">Real members. Real transformation.</h2>
+    </div>
+
+    <div class="story-grid">
+      <article class="story-card" data-reveal>
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=700&q=80" alt="Member transformation portrait, Charlotte">
+        </div>
+        <div class="story-body">
+          <div class="story-stats">
+            <div><strong>14kg</strong><span>lost</span></div>
+            <div><strong>8</strong><span>months</span></div>
+          </div>
+          <p class="story-quote">"Pulse didn't just change my body — it changed how I show up every day."</p>
+          <p class="story-name">Charlotte Hayes</p>
+        </div>
+      </article>
+
+      <article class="story-card" data-reveal>
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=700&q=80" alt="Member transformation portrait, Ethan">
+        </div>
+        <div class="story-body">
+          <div class="story-stats">
+            <div><strong>19kg</strong><span>lost</span></div>
+            <div><strong>11</strong><span>months</span></div>
+          </div>
+          <p class="story-quote">"The coaching here is on another level. I finally understand how to train properly."</p>
+          <p class="story-name">Ethan Brooks</p>
+        </div>
+      </article>
+
+      <article class="story-card" data-reveal>
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1554344728-77cf90d9ed26?auto=format&fit=crop&w=700&q=80" alt="Member transformation portrait, William">
+        </div>
+        <div class="story-body">
+          <div class="story-stats">
+            <div><strong>9kg</strong><span>lost</span></div>
+            <div><strong>5</strong><span>months</span></div>
+          </div>
+          <p class="story-quote">"I've tried every gym in Lagos. Nothing compares to the community at Pulse."</p>
+          <p class="story-name">William Turner</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">Testimonials</p>
+      <h2 class="section-title">Don't just take our word for it.</h2>
+    </div>
+
+    <div class="testi-slider" id="testiSlider">
+      <div class="testi-track" id="testiTrack">
+        <article class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"Best decision I made this year. The trainers actually know your name and your goals."</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=100&q=80" alt="Client photo, Thomas">
+            <div><strong>Thomas Reed</strong><span>Member since 2022</span></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"Clean facility, zero attitude, real results. Pulse set the standard for me."</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=80" alt="Client photo, Sophia">
+            <div><strong>Sophia Mitchell</strong><span>Member since 2021</span></div>
+          </div>
+        </article>
+        <article class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"The programming is genuinely elite. I've hit three new personal bests this year alone."</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Client photo, Emma">
+            <div><strong>Emma Collins</strong><span>Member since 2023</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="testi-dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="faq" id="faq">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section-title">Questions, answered.</h2>
+    </div>
+
+    <div class="faq-list" data-reveal>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do I need prior gym experience to join?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Not at all. Every new member starts with a coach-led assessment so your first program matches exactly where you are today.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can I freeze or cancel my membership?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. All memberships can be paused for up to 60 days a year, and cancelled anytime with 30 days' notice.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Is nutrition coaching included?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Nutrition guidance is included from the Performance plan upward. Starter members can add it as a one-off session.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What are your opening hours?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>The facility runs 24/7 for Performance and Elite members. Starter members have floor access from 5am to 11pm daily.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="final-cta">
+    <div class="final-cta-glow" aria-hidden="true"></div>
+    <div class="final-cta-inner" data-reveal>
+      <h2>Ready To Transform Your Life?</h2>
+      <p>Your first session is on us. No pressure, no contracts to sign on the spot — just a real conversation about your goals.</p>
+      <a href="#contact" class="btn btn-accent btn-lg ripple">Join Today</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer" id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo">PULSE<span>.</span></a>
+      <p>Elite strength training and performance coaching in the heart of Lagos.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter / X">X</a>
+        <a href="#" aria-label="TikTok">TT</a>
+        <a href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="#home">Home</a>
+      <a href="#programs">Programs</a>
+      <a href="#trainers">Trainers</a>
+      <a href="#membership">Membership</a>
+      <a href="#testimonials">Testimonials</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Programs</h4>
+      <a href="#programs">Strength Training</a>
+      <a href="#programs">HIIT</a>
+      <a href="#programs">Functional Fitness</a>
+      <a href="#bmi-calculator">BMI Calculator</a>
+    </div>
+
+    <div class="footer-col footer-newsletter">
+      <h4>Contact</h4>
+      <p>12 Adeyemi Lawson Street,<br>Ikoyi, Lagos</p>
+      <p>hello@pulsefitness.ng</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email" aria-label="Email address" required>
+        <button type="submit" class="btn btn-accent ripple">Sign Up</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Pulse Fitness. All rights reserved.</p>
+    <p>Designed for those who don't quit.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
